@@ -1,0 +1,23 @@
+# Vivado and simulator output
+/build/
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.xpr
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.bit
+xsim.dir/
+work-obj*.cf
+
+# Local Python environment
+.venv/
+__pycache__/
+*.py[cod]
